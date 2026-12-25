@@ -1,7 +1,7 @@
 {
   "name": "@diagrams-so/sdk",
   "version": "1.4.0",
-  "description": "TypeScript SDK for the Diagrams.so public API — generate, edit, and manage cloud architecture diagrams with AI.",
+  "description": "TypeScript SDK for the Diagrams.so public API \u2014 generate, edit, and manage cloud architecture diagrams with AI.",
   "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.js",
@@ -9,7 +9,8 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     }
   },
   "files": [
